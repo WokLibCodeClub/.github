@@ -72,9 +72,9 @@ You do not need to log in to *trinket* for this session.
 Here is some code you can use to make the candle appear to be alight:
 
 ```python
-candle_lit1 = Image('00800:07900:06960:99999:99999')
-candle_lit2 = Image('00700:06870:05960:99999:99999')
-candle_lit3 = Image('00600:04940:04850:99999:99999')
+lit1 = Image('00800:07900:06960:99999:99999')
+lit2 = Image('00700:06870:05960:99999:99999')
+lit3 = Image('00600:04940:04850:99999:99999')
 ```
 </details>
 
