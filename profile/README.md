@@ -18,7 +18,7 @@ We'll let you know nearer the time what's in store - in the mean time have a ver
 
 We hope you will continue progressing at home with the Rapid Router game. See how far you can get! Go to [Rapid Router](https://www.codeforlife.education/rapidrouter/). If you have an account you can log in and check your progress.
 
-If you didn't quite finish the *Catch the Bus* project at the last session you can work on it at home. The instructions are here: [Catch the Bus](https://projects.raspberrypi.org/en/projects/catch-the-bus).
+If you didn't quite finish the *Catch the Bus* project at the last Scratch session you can work on it at home. The instructions are here: [Catch the Bus](https://projects.raspberrypi.org/en/projects/catch-the-bus).
 
 <details><summary></summary> 
 https://www.bebras.uk/index.php?action=anon_join&grp_id=28132
