@@ -14,13 +14,7 @@ $\color{#f00}{\textsf{PLEASE MAKE SURE YOU KNOW YOUR PASSWORD FOR LOGGING IN TO 
 
 The next session will take place on **Saturday 30th January 2027**.
 
-![BBC microbit](microbit_v2-removebg.png)
-
-At the next session we will be using the BBC micro:bits to create a *Festive Decoration* for the festive season. This will give you a chance to be creative with your own screen design and sound.
-
-We have made a powerpoint presentation to introduce some of the features of the micro:bit which will help you to catch up if you missed the last session. You can open this file here: [Fun_with_Microbits.pptx](https://1drv.ms/p/c/0ea54730735a1344/IQBJX9BJvgjwQrdRciR31UqDAQbm8uG_52PNV06depQ2rOg?e=3Ed6mu).
-
-We will do our coding through Microbit Classroom, which allows us to share code with all the students. Everybody's code is stored with the Classroom session, and you don't need to log in to *Scratch* or *Rapid Router* for this session.
+We'll let you know nearer the time what's in store - in the mean time have a very happy Christmas holiday season.
 
 We hope you will continue progressing at home with the Rapid Router game. See how far you can get! Go to [Rapid Router](https://www.codeforlife.education/rapidrouter/). If you have an account you can log in and check your progress.
 
@@ -60,23 +54,7 @@ Once you have made an account you can login by going to [www.codeforlife.educati
 
 The next session will take place on **Saturday 30th January 2027**.
 
-![BBC microbit](microbit_v2-removebg.png)
-
-At the next session we will code up the BBC micro:bit to become a festive candle. We will use clever coding methods to light the candle and then blow it out!
-
-We will do our coding through Microbit Classroom, which allows us to share code with all the students. Everybody's code is stored with the Classroom session, and you don't need to log in to any online account.
-
-You do not need to log in to *trinket* for this session.
-
-<details><summary></summary> 
-Here is some code you can use to make the candle appear to be alight:
-
-```python
-lit1 = Image('00800:07900:06960:99999:99999')
-lit2 = Image('00700:06870:05960:99999:99999')
-lit3 = Image('00600:04940:04850:99999:99999')
-```
-</details>
+We haven't decided what to do at the next session yet. Keep looking here for more information. Meanwhile, enjoy the holidays!
 
 At a previous Python session on 31st October 2026 we completed code for getting a turtle to draw shapes of many sides. You can find the completed code for this project here: [graphics](https://trinket.strivemath.org/library/trinkets/69dd155abf91).
 
